@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MedLink Inventory</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #b39b8d;
+            margin: 0;
+        }
+
+        .sidebar {
+            background: #e0d5d5;
+            width: 200px;
+            height: 100vh;
+            position: fixed;
+            padding: 20px;
+        }
+
+        .sidebar h2 {
+            color: #278acb;
+        }
+
+        .sidebar a {
+            display: block;
+            padding: 18px 0;
+            color: black;
+            text-decoration: none;
+        }
+
+        .content {
+            margin-left: 240px;
+            padding: 25px;
+        }
+
+        .container {
+            background: #eee;
+            padding: 20px;
+            border-radius: 20px;
+        }
+
+        input, select, button {
+            padding: 12px;
+            margin: 5px;
+            border-radius: 20px;
+            border: 1px solid #ccc;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+        }
+
+        th {
+            background: #ddd;
+        }
+
+        .green {
+            background: lightgreen;
+            border-radius: 15px;
+            padding: 5px;
+        }
+
+        .orange {
+            background: orange;
+            border-radius: 15px;
+            padding: 5px;
+        }
+
+        .red {
+            background: lightcoral;
+            border-radius: 15px;
+            padding: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>medlink</h2>
+        <a href="#">⌕ Search</a>
+        <a href="#">⌘ Dashboard</a>
+        <a href="#"><b>◇ Inventory</b></a>
+        <a href="#">➜ Transaction</a>
+        <a href="#">♧ Notification</a>
+        <a href="#">♙ Account</a>
+        <a href="#">Logout</a>
+        <a href="#">⚙ Settings</a>
+    </div>
+
+    <div class="content">
+        <h1>Inventory</h1>
+
+        <div class="container">
+
+            <input type="text" placeholder="Search Inventory">
+
+            <select>
+                <option>Category</option>
+                <option>PPE</option>
+                <option>Medical Devices</option>
+                <option>Injection</option>
+            </select>
+
+            <select>
+                <option>Storage Location</option>
+                <option>Pharmacy</option>
+                <option>ER Storage</option>
+                <option>ICU</option>
+            </select>
+
+            <select>
+                <option>Stock Status</option>
+                <option>In Stock</option>
+                <option>Low Stock</option>
+                <option>Out of Stock</option>
+            </select>
+
+            <button>Add Supply</button>
+
+            <h3>All Items　 In Stock　 Low Stock　 Expiring Soon　 Out of Stock</h3>
+
+            <table>
+                <tr>
+                    <th>Supply Name</th>
+                    <th>Category</th>
+                    <th>Location</th>
+                    <th>Stock Level</th>
+                    <th>Expiration</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>Surgical Gloves</td>
+                    <td>PPE</td>
+                    <td>OR Supply Room</td>
+                    <td>120/500</td>
+                    <td>2/12/2028</td>
+                    <td><span class="green">In Stock</span></td>
+                </tr>
+
+                <tr>
+                    <td>Surgical Mask</td>
+                    <td>PPE</td>
+                    <td>Central Supply</td>
+                    <td>45/50</td>
+                    <td>3/14/2028</td>
+                    <td><span class="green">In Stock</span></td>
+                </tr>
+
+                <tr>
+                    <td>Bandage</td>
+                    <td>Consumables</td>
+                    <td>ER Storage</td>
+                    <td>45/50</td>
+                    <td>4/15/2029</td>
+                    <td><span class="green">In Stock</span></td>
+                </tr>
+
+                <tr>
+                    <td>Stethoscope</td>
+                    <td>Medical Devices</td>
+                    <td>ER Storage</td>
+                    <td>30/500</td>
+                    <td>N/A</td>
+                    <td><span class="orange">Low Stock</span></td>
+                </tr>
+
+                <tr>
+                    <td>Syringe</td>
+                    <td>Injection</td>
+                    <td>Pharmacy</td>
+                    <td>15/100</td>
+                    <td>8/8/2027</td>
+                    <td><span class="green">In Stock</span></td>
+                </tr>
+
+                <tr>
+                    <td>IV Bag</td>
+                    <td>Injection</td>
+                    <td>ICU</td>
+                    <td>30/100</td>
+                    <td>3/26/2027</td>
+                    <td><span class="orange">Low Stock</span></td>
+                </tr>
+
+                <tr>
+                    <td>Blood Bag</td>
+                    <td>Blood Bank</td>
+                    <td>Blood Bank</td>
+                    <td>0/50</td>
+                    <td>N/A</td>
+                    <td><span class="red">Out of Stock</span></td>
+                </tr>
+
+            </table>
+
+        </div>
+    </div>
+
+</body>
+</html>
